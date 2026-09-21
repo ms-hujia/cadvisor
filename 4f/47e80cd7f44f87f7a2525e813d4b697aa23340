@@ -1,0 +1,20 @@
+ci/Dockerfile
+  s_3d217552fe749b::t_45b79e87ed6536 81
+  s_3d217552fe749b::t_ded0969902c59f 75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "4f47e80cd7f44f87f7a2525e813d4b697aa23340",
+  "prompts": {},
+  "sessions": {
+    "s_3d217552fe749b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0c2fe-2b7d-7502-a7cb-9729b7ec50b7",
+        "model": "gpt-5.6-luna"
+      },
+      "human_author": "austinzhang <austin.zhang@zoom.us>"
+    }
+  }
+}
