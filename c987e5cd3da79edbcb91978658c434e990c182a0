@@ -1,0 +1,32 @@
+ci/Dockerfile
+  s_708e5643f3c427::t_5489a324e6618a 77,81
+deploy/Dockerfile
+  s_708e5643f3c427::t_9931f18a568acf 101,105
+  s_708e5643f3c427::t_d7bfcfe9e044a2 99
+go.mod
+  s_708e5643f3c427::t_634d1293234191 76-78
+  s_708e5643f3c427::t_c255a22da5e39c 31
+cmd/go.mod
+  s_708e5643f3c427::t_c255a22da5e39c 122
+  s_708e5643f3c427::t_634d1293234191 24,36,80-81,117-118,120-121
+cmd/go.sum
+  s_708e5643f3c427::t_a2e4f9d1f7ad7c 1-2,123-126,241-244,252-253,268-269,303-304,317-326
+go.sum
+  s_708e5643f3c427::t_5932723ed59252 143-146,158-159,171-172,183-186
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "c987e5cd3da79edbcb91978658c434e990c182a0",
+  "prompts": {},
+  "sessions": {
+    "s_708e5643f3c427": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a01e7d-2c9f-7822-a57f-c0f62f636ae5",
+        "model": "gpt-5.6-luna"
+      },
+      "human_author": "luis.zheng <luis.zheng@zoom.us>"
+    }
+  }
+}
