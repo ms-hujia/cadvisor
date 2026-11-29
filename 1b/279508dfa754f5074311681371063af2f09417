@@ -1,0 +1,27 @@
+cmd/go.mod
+  s_e7b82a08eb9091::t_d25147b91ab26f 22,73,90,110,113-116
+  s_e7b82a08eb9091::t_841c2173c2a5b4 117
+go.mod
+  s_e7b82a08eb9091::t_841c2173c2a5b4 75
+  s_e7b82a08eb9091::t_d2a8cd2fb5103c 29,56,68,71-74
+cmd/go.sum
+  s_e7b82a08eb9091::t_296a67ce73db89 92-93,152-153,213-214,221-222,230-235,240-243
+go.sum
+  s_e7b82a08eb9091::t_bc8883fb72b4eb 66-67,120-121,123-124,131-136,141-144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "1b279508dfa754f5074311681371063af2f09417",
+  "prompts": {},
+  "sessions": {
+    "s_e7b82a08eb9091": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ff4a0-b670-76b2-b91c-2cef004d1222",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "austinzhang <austin.zhang@zoom.us>"
+    }
+  }
+}
