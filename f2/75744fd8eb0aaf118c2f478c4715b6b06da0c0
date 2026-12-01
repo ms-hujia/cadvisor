@@ -1,0 +1,23 @@
+go.mod
+  s_e7b82a08eb9091::t_c0fe4557398339 3
+cmd/go.mod
+  s_e7b82a08eb9091::t_c0fe4557398339 3
+ci/Dockerfile
+  s_e7b82a08eb9091::t_c0fe4557398339 3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "f275744fd8eb0aaf118c2f478c4715b6b06da0c0",
+  "prompts": {},
+  "sessions": {
+    "s_e7b82a08eb9091": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019ff4a0-b670-76b2-b91c-2cef004d1222",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "austinzhang <austin.zhang@zoom.us>"
+    }
+  }
+}
