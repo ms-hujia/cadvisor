@@ -1,0 +1,21 @@
+cmd/go.mod
+  s_4c559fd5676914::t_2422d5d1b46455 77
+cmd/go.sum
+  s_4c559fd5676914::t_440b9826cd88e2 101-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "adbd0a369ac4df3be38227190903c14aa7ceea9c",
+  "prompts": {},
+  "sessions": {
+    "s_4c559fd5676914": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1c9cd-f5ce-7f62-838d-e1970fcc4ce2",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "austinzhang <austin.zhang@zoom.us>"
+    }
+  }
+}
