@@ -1,0 +1,19 @@
+.github/dependabot.yml
+  s_824b844587a743::t_4f4eb1da76d834 15-18,34-37,53-56
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "b83e9680e97090f42d034ffad89647191892a919",
+  "prompts": {},
+  "sessions": {
+    "s_824b844587a743": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1eb45917-9a22-4ace-b368-4d8910fe6c26",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "Henry Jiang <henry.jiang@zoom.us>"
+    }
+  }
+}
