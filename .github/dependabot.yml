@@ -12,6 +12,10 @@ updates:
     labels:
       - "dependencies"
       - "go"
+    ignore:
+      # Keep the Go toolchain version under manual control.
+      - dependency-name: "go"
+      - dependency-name: "toolchain"
     groups:
       go-minor-and-patch:
         update-types:
@@ -27,6 +31,10 @@ updates:
     labels:
       - "dependencies"
       - "go"
+    ignore:
+      # Keep the Go toolchain version under manual control.
+      - dependency-name: "go"
+      - dependency-name: "toolchain"
     groups:
       go-minor-and-patch:
         update-types:
@@ -42,6 +50,10 @@ updates:
     labels:
       - "dependencies"
       - "go"
+    ignore:
+      # Keep the Go toolchain version under manual control.
+      - dependency-name: "go"
+      - dependency-name: "toolchain"
     groups:
       go-minor-and-patch:
         update-types:
