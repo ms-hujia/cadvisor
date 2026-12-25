@@ -9,9 +9,6 @@ updates:
       interval: "weekly"
       day: "monday"
     open-pull-requests-limit: 10
-    labels:
-      - "dependencies"
-      - "go"
     ignore:
       # Keep the Go toolchain version under manual control.
       - dependency-name: "go"
@@ -28,9 +25,6 @@ updates:
       interval: "weekly"
       day: "monday"
     open-pull-requests-limit: 5
-    labels:
-      - "dependencies"
-      - "go"
     ignore:
       # Keep the Go toolchain version under manual control.
       - dependency-name: "go"
@@ -47,9 +41,6 @@ updates:
       interval: "weekly"
       day: "monday"
     open-pull-requests-limit: 5
-    labels:
-      - "dependencies"
-      - "go"
     ignore:
       # Keep the Go toolchain version under manual control.
       - dependency-name: "go"
@@ -68,7 +59,6 @@ updates:
       day: "monday"
     open-pull-requests-limit: 5
     labels:
-      - "dependencies"
       - "docker"
 
   - package-ecosystem: "docker"
@@ -78,7 +68,6 @@ updates:
       day: "monday"
     open-pull-requests-limit: 5
     labels:
-      - "dependencies"
       - "docker"
 
   # GitHub Actions used in .github/workflows/.
@@ -89,7 +78,6 @@ updates:
       day: "monday"
     open-pull-requests-limit: 5
     labels:
-      - "dependencies"
       - "github-actions"
     groups:
       github-actions:
