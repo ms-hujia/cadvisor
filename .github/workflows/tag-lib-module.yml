@@ -18,7 +18,7 @@ jobs:
       contents: write  # Needed for pushing the lib/<tag> tag
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v6
+        uses: actions/checkout@v7
         with:
           ref: ${{ github.event_name == 'workflow_dispatch' && inputs.tag || github.ref }}
 
