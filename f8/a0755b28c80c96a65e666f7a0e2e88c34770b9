@@ -1,0 +1,22 @@
+ci/Dockerfile
+  s_e2f1ebbb3a5e95::t_31790f035e83fd 40-41
+  s_e2f1ebbb3a5e95::t_769ed3e1315c65 4-7
+  s_e2f1ebbb3a5e95::t_c6cd3afe9f0159 71-72,75,82
+  s_e2f1ebbb3a5e95::t_ffa26784795244 2
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.16",
+  "base_commit_sha": "f8a0755b28c80c96a65e666f7a0e2e88c34770b9",
+  "prompts": {},
+  "sessions": {
+    "s_e2f1ebbb3a5e95": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e41819dc-e1f1-4899-bb2d-eba25a3bbb2d",
+        "model": "claude-haiku-5-5"
+      },
+      "human_author": "Henry Jiang <henry.jiang@zoom.us>"
+    }
+  }
+}
